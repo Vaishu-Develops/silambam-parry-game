@@ -1,0 +1,88 @@
+/**
+ * All tunable numbers for Silambam Parry live here.
+ * Never hard-code timings, sizes, or thresholds in scene files.
+ */
+export const GAME_CONFIG = {
+  DISPLAY: {
+    WIDTH: 1280,
+    HEIGHT: 720,
+    BACKGROUND_COLOR: '#12101A',
+    SAFE_MARGIN_X: 60,
+    SAFE_MARGIN_Y: 30
+  },
+
+  COLORS: {
+    BACKGROUND_HEX: 0x12101a,
+    FLOOR_LINE_HEX: 0x2a263d,
+    PLAYER_HEX: 0xf4ede4,
+    ENEMY_HEX: 0x9e95b5,
+    ENEMY_HIGH_HEX: 0xd97742,
+    ENEMY_LOW_HEX: 0x5c80bc,
+    ENEMY_SPIN_HEX: 0x9b5de5,
+    SPARK_GOLD_HEX: 0xf5b301,
+    PARRY_GOLD: '#F5B301',
+    HIT_RED: '#D62828',
+    HIT_RED_HEX: 0xd62828,
+    TEXT_WHITE: '#F4EDE4',
+    TEXT_MUTED: '#A89F91',
+    POSTURE_EMPTY_HEX: 0x2a263d,
+    POSTURE_FRAME_HEX: 0x524b69
+  },
+
+  ARENA: {
+    CENTER_X: 640,
+    FLOOR_Y: 520,
+    FIGHTER_SPACING_PX: 400,
+    PLAYER_WIDTH: 72,
+    PLAYER_HEIGHT: 150,
+    ENEMY_WIDTH: 72,
+    ENEMY_HEIGHT: 150,
+    ENEMY_HIGH_LIFT_PX: 32,
+    ENEMY_LOW_DROP_PX: 26,
+    PLAYER_PARRY_LIFT_PX: 28,
+    PLAYER_PARRY_DROP_PX: 24,
+    PLAYER_PARRY_SHIFT_X: 18,
+    PLAYER_GUARD_MS: 220,
+    PLAYER_HIT_FLASH_MS: 250,
+    STAFF_THICKNESS: 8,
+    STAFF_LENGTH: 110
+  },
+
+  ATTACK: {
+    INITIAL_DELAY_MS: 1000,
+    WINDUP_MS: 600,
+    SPARK_LEAD_MS: 100,
+    RECOVERY_MS: 400
+  },
+
+  TIMING: {
+    PARRY_WINDOW_MS: 120,
+    EARLY_ACCEPT_MS: 200
+  },
+
+  CONTROLS: {
+    SWIPE_THRESHOLD_PX: 30
+  },
+
+  POSTURE: {
+    MAX_ORBS: 5,
+    ORB_RADIUS_PX: 14,
+    ORB_SPACING_PX: 44,
+    BAR_Y: 56,
+    FRAME_WIDTH_PX: 260,
+    FRAME_HEIGHT_PX: 48,
+    FINISHER_DURATION_MS: 1200
+  },
+
+  UI: {
+    FEEDBACK_DURATION_MS: 450,
+    FEEDBACK_Y: 250,
+    FEEDBACK_FONT_SIZE: '56px',
+    COMBO_FONT_SIZE: '28px',
+    HINT_FONT_SIZE: '18px',
+    PHASE_FONT_SIZE: '18px',
+    POSTURE_LABEL_FONT_SIZE: '12px',
+    EDGE_ARROW_FONT_SIZE: '54px',
+    EDGE_ARROW_OFFSET_X: 90
+  }
+} as const;
