@@ -17,8 +17,10 @@
         background-color: #0a0a0f;
         overflow: hidden;
         touch-action: none;
+        overscroll-behavior: none;
         user-select: none;
         -webkit-user-select: none;
+        -webkit-touch-callout: none;
       }
       #app {
         width: 100%;
@@ -28,8 +30,13 @@
       }
       canvas {
         display: block;
+        margin: 0;
+        overflow: hidden;
         touch-action: none;
         overscroll-behavior: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
       }
     </style>
   </head>
