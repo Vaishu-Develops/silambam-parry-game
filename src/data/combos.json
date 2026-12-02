@@ -1,0 +1,29 @@
+[
+  {
+    "id": "basic_01",
+    "attacks": [
+      { "type": "HIGH", "gapAfterMs": 700 },
+      { "type": "LOW", "gapAfterMs": 700 },
+      { "type": "HIGH", "gapAfterMs": 900 }
+    ]
+  },
+  {
+    "id": "spin_mix_01",
+    "attacks": [
+      { "type": "HIGH", "gapAfterMs": 650 },
+      { "type": "SPIN_L", "gapAfterMs": 700 },
+      { "type": "LOW", "gapAfterMs": 650 },
+      { "type": "SPIN_R", "gapAfterMs": 900 }
+    ]
+  },
+  {
+    "id": "spin_mix_02",
+    "attacks": [
+      { "type": "LOW", "gapAfterMs": 650 },
+      { "type": "SPIN_R", "gapAfterMs": 650 },
+      { "type": "SPIN_L", "gapAfterMs": 700 },
+      { "type": "HIGH", "gapAfterMs": 900 }
+    ]
+  }
+]
+
