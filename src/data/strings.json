@@ -1,0 +1,25 @@
+{
+  "en": {
+    "title": "SILAMBAM PARRY",
+    "tagline": "Oru Viral. Oru Vetri.",
+    "perfect": "THADU!\nதடு",
+    "great": "SEMMA!\nசெம்ம",
+    "good": "GOOD!\nநன்று",
+    "miss": "AYYO!\nஅய்யோ!",
+    "finisher": "VETRI ADI!\nவெற்றி அடி",
+    "victory": "VETRI! (VICTORY)",
+    "defeat": "AYYO... (DEFEAT)"
+  },
+  "ta": {
+    "title": "சிலம்பம் தடு",
+    "tagline": "ஒரு விரல். ஒரு வெற்றி.",
+    "perfect": "தடு!\nTHADU!",
+    "great": "செம்ம!\nSEMMA!",
+    "good": "நன்று!\nGOOD!",
+    "miss": "அய்யோ!\nAYYO!",
+    "finisher": "வெற்றி அடி!\nVETRI ADI!",
+    "victory": "வெற்றி!",
+    "defeat": "அய்யோ... தோல்வி"
+  }
+}
+
