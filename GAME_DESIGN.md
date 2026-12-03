@@ -20,7 +20,7 @@
 
 **Feeling we want:** calm focus, then a rush. Like playing a drum, but the drum hits back.
 
-**Target player:** Indian mobile players (especially Tamil), age 13-35, on budget Android phones (₹8,000 range, 3 GB RAM or less).
+**Target player:** Indian mobile players (especially Tamil), age 13-35, on budget Android phones (₹8,000 range, 6 GB RAM or less).
 
 **Platform:** Android first (via Capacitor). **Landscape** orientation, locked (decision made, see 5.1). 100% offline gameplay.
 
