@@ -3,10 +3,8 @@ import { GAME_CONFIG } from './config/gameConfig';
 import { CalibrationScene } from './scenes/CalibrationScene';
 import { FightScene } from './scenes/FightScene';
 import { MenuScene } from './scenes/MenuScene';
+import { PreloadScene } from './scenes/PreloadScene';
 import { ResultScene } from './scenes/ResultScene';
-import { SaveSystem } from './systems/SaveSystem';
-
-const saveData = SaveSystem.load();
 
 const config: Phaser.Types.Core.GameConfig = {
   type: Phaser.AUTO,
@@ -23,9 +21,7 @@ const config: Phaser.Types.Core.GameConfig = {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH
   },
-  scene: saveData.hasCalibrated
-    ? [MenuScene, FightScene, ResultScene, CalibrationScene]
-    : [CalibrationScene, MenuScene, FightScene, ResultScene]
+  scene: [PreloadScene, MenuScene, FightScene, ResultScene, CalibrationScene]
 };
 
 new Phaser.Game(config);
